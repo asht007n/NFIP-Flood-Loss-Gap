@@ -1,0 +1,6 @@
+# Versions the pipeline and tests were run with.
+duckdb==1.5.6
+pandas==3.0.5
+requests==2.34.2
+matplotlib==3.11.2
+pytest==9.1.1

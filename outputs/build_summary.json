@@ -1,0 +1,62 @@
+{
+  "params": {
+    "max_term_days": 1098,
+    "min_earned_premium_per_year": 200000,
+    "min_earned_premium_5y": 1000000,
+    "min_uninsured_structures": 100000,
+    "n_top_events": 10,
+    "start_year": 2010,
+    "end_year": 2025
+  },
+  "raw_rows": {
+    "raw_claims": 175430,
+    "raw_policies": 2705125,
+    "raw_penetration": 3159
+  },
+  "manifest": {
+    "nfip_claims_v3_NY.csv.gz": 175430,
+    "nfip_policies_v3_NY.csv.gz": 2705125,
+    "nfip_penetration_rates_v1.csv.gz": 3159
+  },
+  "dq_policy_exclusions": {
+    "n_records": 2705125,
+    "n_missing_dates": 0,
+    "n_nonpositive_term": 49,
+    "n_term_too_long": 0,
+    "n_missing_premium": 0,
+    "n_cancelled_before_start": 44894,
+    "n_cancelled_mid_term": 45521,
+    "premium_on_cancelled_terms": 59596974.0,
+    "premium_unearned_on_cancellation": 31305328.97
+  },
+  "unknown_county": {
+    "claims": 850,
+    "policies": 8154
+  },
+  "state_benchmarks": [
+    {
+      "state": "NY",
+      "state_loss_ratio": 1.770219236,
+      "state_claims_per_1000_contract_years": 39.92427607,
+      "state_penetration_rate": 0.02510591825,
+      "state_share_paid_outside_sfha": 0.2597384122,
+      "state_loss_ratio_outside_sfha": 2.050576264,
+      "state_loss_ratio_sfha": 1.689959903
+    }
+  ],
+  "state_totals": [
+    {
+      "state": "NY",
+      "earned_premium": 2908633587.0,
+      "paid_total": 5148919127.0,
+      "loss_ratio": 1.770219236
+    }
+  ],
+  "exports": {
+    "county_zone_year.csv": 4048,
+    "county_rank.csv": 744,
+    "county_gap.csv": 62,
+    "events.csv": 668,
+    "dim_zone.csv": 5
+  }
+}

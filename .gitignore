@@ -1,0 +1,12 @@
+# Raw FEMA extracts and the database are rebuilt by the pipeline; never commit them.
+data/raw/*
+!data/raw/.gitkeep
+data/*.duckdb
+data/*.duckdb.wal
+*.part
+
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+.DS_Store

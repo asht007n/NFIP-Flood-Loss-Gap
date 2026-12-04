@@ -1,0 +1,6 @@
+zone,zone_label,is_sfha
+A,A zones: 1% annual chance (SFHA),true
+D,D: undetermined risk,false
+U,Unknown / not reported,false
+V,V zones: coastal high hazard (SFHA),true
+X,X/B/C: outside the SFHA,false

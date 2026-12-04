@@ -1,0 +1,669 @@
+state,flood_event,county_fips,county_name,zone,zone_label,is_sfha,first_date_of_loss,last_date_of_loss,n_claims,n_paid_claims,paid_total,n_tidal,n_riverine,n_rainfall
+NY,April 2007 Nor'easter,36001,Albany,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-16,5,3,16220.88,0,2,3
+NY,April 2007 Nor'easter,36001,Albany,X,X/B/C: outside the SFHA,false,2007-04-16,2007-04-17,10,7,113441.14,1,2,7
+NY,April 2007 Nor'easter,36005,Bronx,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-18,30,28,375908.14,1,1,27
+NY,April 2007 Nor'easter,36005,Bronx,V,V zones: coastal high hazard (SFHA),true,2007-04-15,2007-04-15,1,1,20021.82,0,0,1
+NY,April 2007 Nor'easter,36005,Bronx,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-17,16,12,134863.22,0,0,14
+NY,April 2007 Nor'easter,36021,Columbia,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-16,7,7,75163.62,0,2,5
+NY,April 2007 Nor'easter,36021,Columbia,X,X/B/C: outside the SFHA,false,2007-04-16,2007-04-16,4,4,57218.57,0,2,2
+NY,April 2007 Nor'easter,36027,Dutchess,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-18,105,89,3476301.18,1,33,66
+NY,April 2007 Nor'easter,36027,Dutchess,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-18,42,32,675254.76,2,11,25
+NY,April 2007 Nor'easter,36039,Greene,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-16,4,3,51553.32,0,1,3
+NY,April 2007 Nor'easter,36039,Greene,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-16,4,4,38085.27,0,0,4
+NY,April 2007 Nor'easter,36047,Kings,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-15,2,0,0.0,0,0,2
+NY,April 2007 Nor'easter,36047,Kings,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-17,6,2,11982.74,0,0,6
+NY,April 2007 Nor'easter,36055,Monroe,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-16,2,1,5701.55,0,0,1
+NY,April 2007 Nor'easter,36055,Monroe,X,X/B/C: outside the SFHA,false,2007-04-16,2007-04-16,1,1,3211.42,0,0,1
+NY,April 2007 Nor'easter,36057,Montgomery,A,A zones: 1% annual chance (SFHA),true,2007-04-16,2007-04-16,1,1,8195.09,0,1,0
+NY,April 2007 Nor'easter,36057,Montgomery,X,X/B/C: outside the SFHA,false,2007-04-16,2007-04-16,1,0,0.0,0,0,1
+NY,April 2007 Nor'easter,36059,Nassau,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-17,101,79,1121705.8,34,7,59
+NY,April 2007 Nor'easter,36059,Nassau,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-17,11,9,43506.97,0,1,10
+NY,April 2007 Nor'easter,36061,New York,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-18,7,6,62235.3,0,0,7
+NY,April 2007 Nor'easter,36061,New York,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-16,10,7,87657.55,0,0,10
+NY,April 2007 Nor'easter,36067,Onondaga,A,A zones: 1% annual chance (SFHA),true,2007-04-16,2007-04-16,1,0,0.0,0,0,0
+NY,April 2007 Nor'easter,36067,Onondaga,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-15,1,1,1468.6,0,1,0
+NY,April 2007 Nor'easter,36071,Orange,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-17,79,70,1213334.51,1,28,48
+NY,April 2007 Nor'easter,36071,Orange,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-18,33,26,219299.06,2,6,23
+NY,April 2007 Nor'easter,36079,Putnam,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-16,9,7,112878.46,0,2,7
+NY,April 2007 Nor'easter,36079,Putnam,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-17,9,6,90673.43,1,1,7
+NY,April 2007 Nor'easter,36081,Queens,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-18,32,29,336770.73,3,2,27
+NY,April 2007 Nor'easter,36081,Queens,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-16,9,6,29028.43,1,0,7
+NY,April 2007 Nor'easter,36083,Rensselaer,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-17,3,2,14703.67,0,0,3
+NY,April 2007 Nor'easter,36083,Rensselaer,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-16,2,2,15258.41,0,0,2
+NY,April 2007 Nor'easter,36085,Richmond,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-19,123,105,686924.16,5,8,104
+NY,April 2007 Nor'easter,36085,Richmond,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-18,63,49,260296.15,2,4,56
+NY,April 2007 Nor'easter,36087,Rockland,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-17,47,41,947214.71,1,12,34
+NY,April 2007 Nor'easter,36087,Rockland,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-18,53,48,1146919.1,3,16,33
+NY,April 2007 Nor'easter,36091,Saratoga,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-17,8,3,90299.06,0,3,4
+NY,April 2007 Nor'easter,36091,Saratoga,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-16,2,2,11115.46,0,2,0
+NY,April 2007 Nor'easter,36093,Schenectady,A,A zones: 1% annual chance (SFHA),true,2007-04-16,2007-04-17,9,7,74064.39,0,4,4
+NY,April 2007 Nor'easter,36093,Schenectady,X,X/B/C: outside the SFHA,false,2007-04-16,2007-04-16,6,6,38480.71,0,0,6
+NY,April 2007 Nor'easter,36095,Schoharie,A,A zones: 1% annual chance (SFHA),true,2007-04-16,2007-04-16,4,3,8422.39,0,0,3
+NY,April 2007 Nor'easter,36095,Schoharie,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-16,4,4,24745.28,0,1,3
+NY,April 2007 Nor'easter,36103,Suffolk,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-18,139,106,1691885.2,42,13,74
+NY,April 2007 Nor'easter,36103,Suffolk,V,V zones: coastal high hazard (SFHA),true,2007-04-15,2007-04-19,17,16,771224.34,13,1,3
+NY,April 2007 Nor'easter,36103,Suffolk,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-16,40,28,556182.16,13,2,22
+NY,April 2007 Nor'easter,36105,Sullivan,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-16,4,4,28571.13,0,2,2
+NY,April 2007 Nor'easter,36111,Ulster,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-18,45,35,749111.04,0,9,35
+NY,April 2007 Nor'easter,36111,Ulster,U,Unknown / not reported,false,2007-04-15,2007-04-17,12,11,86957.16,0,4,8
+NY,April 2007 Nor'easter,36111,Ulster,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-17,29,27,409699.61,3,12,14
+NY,April 2007 Nor'easter,36119,Westchester,A,A zones: 1% annual chance (SFHA),true,2007-04-15,2007-04-19,659,608,26148237.05,30,259,364
+NY,April 2007 Nor'easter,36119,Westchester,V,V zones: coastal high hazard (SFHA),true,2007-04-15,2007-04-15,2,2,14178.56,0,2,0
+NY,April 2007 Nor'easter,36119,Westchester,X,X/B/C: outside the SFHA,false,2007-04-15,2007-04-18,362,326,8186578.68,30,89,239
+NY,December Storm - Nor'easter,36005,Bronx,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-11,126,105,1348797.05,77,3,17
+NY,December Storm - Nor'easter,36005,Bronx,U,Unknown / not reported,false,1992-12-11,1992-12-11,6,6,87758.03,3,0,1
+NY,December Storm - Nor'easter,36005,Bronx,V,V zones: coastal high hazard (SFHA),true,1992-12-11,1992-12-12,30,27,433683.53,20,2,3
+NY,December Storm - Nor'easter,36005,Bronx,X,X/B/C: outside the SFHA,false,1992-12-11,1992-12-12,85,61,836535.95,51,2,14
+NY,December Storm - Nor'easter,36025,Delaware,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-11,2,2,34044.61,2,0,0
+NY,December Storm - Nor'easter,36029,Erie,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-12,3,3,23423.6,2,0,0
+NY,December Storm - Nor'easter,36045,Jefferson,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-11,3,0,0.0,0,1,1
+NY,December Storm - Nor'easter,36047,Kings,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-12,172,140,2008953.14,112,16,16
+NY,December Storm - Nor'easter,36047,Kings,U,Unknown / not reported,false,1992-12-11,1992-12-11,15,12,177838.12,0,0,10
+NY,December Storm - Nor'easter,36047,Kings,X,X/B/C: outside the SFHA,false,1992-12-11,1992-12-12,96,68,1213395.07,63,0,10
+NY,December Storm - Nor'easter,36055,Monroe,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-11,1,0,0.0,0,0,0
+NY,December Storm - Nor'easter,36059,Nassau,A,A zones: 1% annual chance (SFHA),true,1992-12-10,1992-12-13,3039,2539,32536853.04,1846,73,744
+NY,December Storm - Nor'easter,36059,Nassau,D,D: undetermined risk,false,1992-12-11,1992-12-11,3,2,5574.18,3,0,0
+NY,December Storm - Nor'easter,36059,Nassau,U,Unknown / not reported,false,1992-12-11,1992-12-11,19,16,224025.24,2,1,9
+NY,December Storm - Nor'easter,36059,Nassau,V,V zones: coastal high hazard (SFHA),true,1992-12-11,1992-12-11,23,19,249905.36,16,0,6
+NY,December Storm - Nor'easter,36059,Nassau,X,X/B/C: outside the SFHA,false,1992-12-10,1992-12-13,534,390,4713298.16,313,8,140
+NY,December Storm - Nor'easter,36061,New York,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-12,39,30,1211319.0,28,3,7
+NY,December Storm - Nor'easter,36061,New York,V,V zones: coastal high hazard (SFHA),true,1992-12-11,1992-12-11,1,1,1491.87,1,0,0
+NY,December Storm - Nor'easter,36061,New York,X,X/B/C: outside the SFHA,false,1992-12-11,1992-12-11,4,4,77834.71,4,0,0
+NY,December Storm - Nor'easter,36075,Oswego,X,X/B/C: outside the SFHA,false,1992-12-11,1992-12-11,1,0,0.0,0,0,0
+NY,December Storm - Nor'easter,36079,Putnam,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-12,3,3,65141.55,3,0,0
+NY,December Storm - Nor'easter,36081,Queens,A,A zones: 1% annual chance (SFHA),true,1992-12-10,1992-12-13,759,667,5764959.85,434,7,167
+NY,December Storm - Nor'easter,36081,Queens,U,Unknown / not reported,false,1992-12-11,1992-12-11,13,10,48465.24,5,0,4
+NY,December Storm - Nor'easter,36081,Queens,V,V zones: coastal high hazard (SFHA),true,1992-12-11,1992-12-11,5,3,94715.92,3,0,1
+NY,December Storm - Nor'easter,36081,Queens,X,X/B/C: outside the SFHA,false,1992-12-10,1992-12-13,253,210,2367648.81,157,1,45
+NY,December Storm - Nor'easter,36083,Rensselaer,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-11,1,0,0.0,1,0,0
+NY,December Storm - Nor'easter,36085,Richmond,A,A zones: 1% annual chance (SFHA),true,1992-12-10,1992-12-12,215,184,1893407.48,139,4,23
+NY,December Storm - Nor'easter,36085,Richmond,U,Unknown / not reported,false,1992-12-11,1992-12-11,16,13,92662.51,7,1,1
+NY,December Storm - Nor'easter,36085,Richmond,V,V zones: coastal high hazard (SFHA),true,1992-12-11,1992-12-11,1,1,5013.02,1,0,0
+NY,December Storm - Nor'easter,36085,Richmond,X,X/B/C: outside the SFHA,false,1992-12-10,1992-12-11,83,57,394683.79,32,0,17
+NY,December Storm - Nor'easter,36087,Rockland,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-11,17,13,52162.22,10,2,4
+NY,December Storm - Nor'easter,36087,Rockland,U,Unknown / not reported,false,1992-12-11,1992-12-11,1,1,698.63,0,0,0
+NY,December Storm - Nor'easter,36087,Rockland,X,X/B/C: outside the SFHA,false,1992-12-11,1992-12-13,20,8,107814.17,13,0,7
+NY,December Storm - Nor'easter,36095,Schoharie,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-11,1,1,63818.87,1,0,0
+NY,December Storm - Nor'easter,36101,Steuben,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-11,1,1,199.08,0,0,1
+NY,December Storm - Nor'easter,36103,Suffolk,A,A zones: 1% annual chance (SFHA),true,1992-12-10,1992-12-13,2421,1989,31564861.48,1468,70,601
+NY,December Storm - Nor'easter,36103,Suffolk,U,Unknown / not reported,false,1992-12-11,1992-12-11,6,5,65031.55,0,0,3
+NY,December Storm - Nor'easter,36103,Suffolk,V,V zones: coastal high hazard (SFHA),true,1992-12-11,1992-12-12,282,225,9399911.23,169,11,82
+NY,December Storm - Nor'easter,36103,Suffolk,X,X/B/C: outside the SFHA,false,1992-12-10,1992-12-13,447,323,4349921.47,259,8,122
+NY,December Storm - Nor'easter,36111,Ulster,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-11,4,3,56454.88,2,1,1
+NY,December Storm - Nor'easter,36117,Wayne,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-11,1,0,0.0,1,0,0
+NY,December Storm - Nor'easter,36119,Westchester,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-12,128,102,2657518.95,80,6,30
+NY,December Storm - Nor'easter,36119,Westchester,U,Unknown / not reported,false,1992-12-11,1992-12-11,3,3,106977.45,1,0,1
+NY,December Storm - Nor'easter,36119,Westchester,V,V zones: coastal high hazard (SFHA),true,1992-12-11,1992-12-12,51,42,1481456.74,24,0,21
+NY,December Storm - Nor'easter,36119,Westchester,X,X/B/C: outside the SFHA,false,1992-12-10,1992-12-12,108,83,1703434.91,56,7,39
+NY,December Storm - Nor'easter,UNKNOWN,Unknown county,A,A zones: 1% annual chance (SFHA),true,1992-12-11,1992-12-12,11,7,598371.17,6,0,4
+NY,December Storm - Nor'easter,UNKNOWN,Unknown county,U,Unknown / not reported,false,1992-12-11,1992-12-11,1,1,2806.0,1,0,0
+NY,December Storm - Nor'easter,UNKNOWN,Unknown county,V,V zones: coastal high hazard (SFHA),true,1992-12-11,1992-12-11,4,4,482429.63,4,0,0
+NY,December Storm - Nor'easter,UNKNOWN,Unknown county,X,X/B/C: outside the SFHA,false,1992-12-11,1992-12-11,3,1,21653.51,2,0,1
+NY,Flooding,36001,Albany,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-01-20,34,24,326467.56,3,21,10
+NY,Flooding,36001,Albany,U,Unknown / not reported,false,1980-03-22,1980-03-22,1,1,1586.0,0,0,1
+NY,Flooding,36001,Albany,V,V zones: coastal high hazard (SFHA),true,1984-03-29,1984-03-29,1,1,7803.96,1,0,0
+NY,Flooding,36001,Albany,X,X/B/C: outside the SFHA,false,1981-02-22,1996-01-20,12,7,206395.28,0,8,4
+NY,Flooding,36003,Allegany,A,A zones: 1% annual chance (SFHA),true,1984-08-13,1996-01-22,65,43,302107.52,3,50,12
+NY,Flooding,36003,Allegany,U,Unknown / not reported,false,1984-08-13,1996-01-22,4,3,10361.03,2,0,2
+NY,Flooding,36003,Allegany,X,X/B/C: outside the SFHA,false,1984-08-13,1996-01-20,20,10,21111.7,6,10,4
+NY,Flooding,36005,Bronx,A,A zones: 1% annual chance (SFHA),true,1978-02-06,1996-10-21,72,56,491525.82,19,14,37
+NY,Flooding,36005,Bronx,U,Unknown / not reported,false,1978-02-06,1996-10-19,110,88,212766.66,38,0,72
+NY,Flooding,36005,Bronx,V,V zones: coastal high hazard (SFHA),true,1996-10-19,1996-10-21,11,11,75725.95,3,1,7
+NY,Flooding,36005,Bronx,X,X/B/C: outside the SFHA,false,1980-10-26,1996-10-20,23,16,135073.84,8,6,8
+NY,Flooding,36007,Broome,A,A zones: 1% annual chance (SFHA),true,1981-02-11,1996-01-20,71,59,493155.73,10,28,33
+NY,Flooding,36007,Broome,U,Unknown / not reported,false,1978-02-07,1981-02-18,8,8,11208.0,5,0,3
+NY,Flooding,36007,Broome,X,X/B/C: outside the SFHA,false,1981-02-11,1996-01-22,58,47,662906.94,9,23,26
+NY,Flooding,36009,Cattaraugus,A,A zones: 1% annual chance (SFHA),true,1981-02-21,1996-01-22,93,71,728056.9,2,70,21
+NY,Flooding,36009,Cattaraugus,U,Unknown / not reported,false,1981-02-17,1985-02-24,6,6,18667.18,5,0,1
+NY,Flooding,36009,Cattaraugus,X,X/B/C: outside the SFHA,false,1981-02-14,1996-01-21,37,28,449272.3,1,21,14
+NY,Flooding,36011,Cayuga,A,A zones: 1% annual chance (SFHA),true,1996-01-19,1996-01-20,15,12,33477.96,0,10,4
+NY,Flooding,36011,Cayuga,U,Unknown / not reported,false,1981-02-11,1996-01-19,4,4,6396.4,0,0,4
+NY,Flooding,36011,Cayuga,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-20,10,7,29391.84,0,6,4
+NY,Flooding,36013,Chautauqua,A,A zones: 1% annual chance (SFHA),true,1981-02-16,1996-01-19,248,210,935191.34,128,77,43
+NY,Flooding,36013,Chautauqua,U,Unknown / not reported,false,1981-02-15,1985-02-25,21,19,49274.21,10,7,4
+NY,Flooding,36013,Chautauqua,X,X/B/C: outside the SFHA,false,1981-02-18,1985-02-23,9,9,27034.56,6,3,0
+NY,Flooding,36015,Chemung,A,A zones: 1% annual chance (SFHA),true,1996-01-19,1996-01-20,43,31,451832.63,1,18,24
+NY,Flooding,36015,Chemung,U,Unknown / not reported,false,1981-02-13,1984-08-12,12,2,916.3,7,3,2
+NY,Flooding,36015,Chemung,X,X/B/C: outside the SFHA,false,1984-08-11,1996-01-20,23,19,256691.63,0,10,12
+NY,Flooding,36017,Chenango,A,A zones: 1% annual chance (SFHA),true,1996-01-19,1996-01-20,4,4,9640.34,0,3,1
+NY,Flooding,36017,Chenango,U,Unknown / not reported,false,1981-02-11,1981-02-11,11,9,7010.43,3,0,8
+NY,Flooding,36017,Chenango,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-19,3,3,37573.92,0,2,1
+NY,Flooding,36019,Clinton,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-01-20,13,12,146456.75,1,5,7
+NY,Flooding,36019,Clinton,U,Unknown / not reported,false,1980-03-21,1981-02-23,11,11,52871.33,3,0,8
+NY,Flooding,36019,Clinton,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-22,5,5,97667.08,0,4,1
+NY,Flooding,36021,Columbia,A,A zones: 1% annual chance (SFHA),true,1987-04-01,1996-01-20,17,13,194385.4,0,15,1
+NY,Flooding,36021,Columbia,U,Unknown / not reported,false,1980-03-21,1981-02-20,10,7,38336.06,2,0,8
+NY,Flooding,36021,Columbia,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-19,2,2,143232.3,0,1,1
+NY,Flooding,36023,Cortland,A,A zones: 1% annual chance (SFHA),true,1996-01-18,1996-01-20,45,32,319585.77,0,24,21
+NY,Flooding,36023,Cortland,U,Unknown / not reported,false,1981-02-20,1984-03-29,2,2,940.34,1,0,1
+NY,Flooding,36023,Cortland,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-20,21,14,260084.9,0,13,8
+NY,Flooding,36025,Delaware,A,A zones: 1% annual chance (SFHA),true,1981-02-11,1996-10-19,109,86,1453898.35,6,92,10
+NY,Flooding,36025,Delaware,U,Unknown / not reported,false,1980-03-21,1996-01-19,14,13,70874.78,8,1,5
+NY,Flooding,36025,Delaware,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-21,31,20,128163.04,0,28,3
+NY,Flooding,36027,Dutchess,A,A zones: 1% annual chance (SFHA),true,1981-02-11,1996-01-20,16,11,45173.99,1,5,9
+NY,Flooding,36027,Dutchess,U,Unknown / not reported,false,1978-02-07,1981-02-15,5,4,3266.95,2,0,3
+NY,Flooding,36027,Dutchess,X,X/B/C: outside the SFHA,false,1987-04-03,1996-10-19,10,7,65072.38,2,3,5
+NY,Flooding,36029,Erie,A,A zones: 1% annual chance (SFHA),true,1978-02-15,1996-10-20,180,142,927627.88,83,76,20
+NY,Flooding,36029,Erie,U,Unknown / not reported,false,1980-03-21,1987-04-03,175,137,744958.03,90,64,21
+NY,Flooding,36029,Erie,X,X/B/C: outside the SFHA,false,1980-10-26,1996-01-19,32,18,96360.58,11,14,7
+NY,Flooding,36031,Essex,A,A zones: 1% annual chance (SFHA),true,1981-02-20,1996-01-20,12,10,99032.83,2,7,3
+NY,Flooding,36031,Essex,U,Unknown / not reported,false,1980-03-21,1981-02-20,20,18,22362.86,8,0,12
+NY,Flooding,36031,Essex,X,X/B/C: outside the SFHA,false,1987-03-31,1996-01-20,11,8,39892.14,1,9,1
+NY,Flooding,36033,Franklin,A,A zones: 1% annual chance (SFHA),true,1996-01-19,1996-01-19,1,1,3220.34,0,1,0
+NY,Flooding,36033,Franklin,U,Unknown / not reported,false,1981-02-24,1981-02-24,1,1,1080.88,1,0,0
+NY,Flooding,36035,Fulton,U,Unknown / not reported,false,1980-03-21,1981-02-20,7,7,8643.45,2,0,5
+NY,Flooding,36037,Genesee,A,A zones: 1% annual chance (SFHA),true,1985-02-24,1996-01-19,4,3,16824.03,1,3,0
+NY,Flooding,36037,Genesee,U,Unknown / not reported,false,1985-02-24,1985-02-25,4,2,10334.95,3,1,0
+NY,Flooding,36037,Genesee,X,X/B/C: outside the SFHA,false,1985-02-24,1996-01-19,6,6,97775.63,1,5,0
+NY,Flooding,36039,Greene,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-01-22,49,38,470998.02,5,32,11
+NY,Flooding,36039,Greene,U,Unknown / not reported,false,1980-03-21,1996-01-19,35,28,276129.52,10,5,20
+NY,Flooding,36039,Greene,X,X/B/C: outside the SFHA,false,1987-04-05,1996-01-21,14,11,81136.21,0,12,1
+NY,Flooding,36041,Hamilton,U,Unknown / not reported,false,1981-02-22,1981-02-22,1,1,7023.56,1,0,0
+NY,Flooding,36043,Herkimer,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1980-03-21,1,1,625.0,0,0,1
+NY,Flooding,36043,Herkimer,U,Unknown / not reported,false,1980-03-21,1981-02-11,8,6,5153.05,2,0,6
+NY,Flooding,36043,Herkimer,X,X/B/C: outside the SFHA,false,1981-02-11,1996-01-21,3,3,202534.96,1,1,1
+NY,Flooding,36045,Jefferson,A,A zones: 1% annual chance (SFHA),true,1985-02-24,1996-01-19,2,2,10529.64,0,2,0
+NY,Flooding,36045,Jefferson,U,Unknown / not reported,false,1981-02-11,1985-02-25,3,3,5635.81,2,1,0
+NY,Flooding,36047,Kings,A,A zones: 1% annual chance (SFHA),true,1978-02-06,1996-10-19,26,14,74363.39,16,3,7
+NY,Flooding,36047,Kings,U,Unknown / not reported,false,1978-02-06,1996-10-19,196,151,595524.08,75,0,121
+NY,Flooding,36047,Kings,V,V zones: coastal high hazard (SFHA),true,1980-10-25,1980-10-25,1,1,346.0,0,0,1
+NY,Flooding,36047,Kings,X,X/B/C: outside the SFHA,false,1984-03-29,1996-10-19,10,4,17234.5,2,2,6
+NY,Flooding,36049,Lewis,U,Unknown / not reported,false,1980-03-22,1981-02-22,2,2,2343.36,2,0,0
+NY,Flooding,36051,Livingston,A,A zones: 1% annual chance (SFHA),true,1996-01-19,1996-01-19,9,8,67596.61,0,1,8
+NY,Flooding,36051,Livingston,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-19,1,1,22118.44,0,1,0
+NY,Flooding,36053,Madison,A,A zones: 1% annual chance (SFHA),true,1996-01-18,1996-01-20,30,28,136183.9,1,17,12
+NY,Flooding,36053,Madison,U,Unknown / not reported,false,1981-02-11,1981-02-11,2,2,8436.84,0,0,2
+NY,Flooding,36053,Madison,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-20,3,2,4801.15,0,2,1
+NY,Flooding,36055,Monroe,A,A zones: 1% annual chance (SFHA),true,1981-02-20,1996-10-20,8,2,1180.08,2,3,1
+NY,Flooding,36055,Monroe,X,X/B/C: outside the SFHA,false,1985-02-28,1996-10-19,3,2,9951.62,2,0,1
+NY,Flooding,36057,Montgomery,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-01-21,10,8,87370.25,2,5,3
+NY,Flooding,36057,Montgomery,U,Unknown / not reported,false,1980-03-21,1987-04-05,21,19,120603.12,7,0,14
+NY,Flooding,36057,Montgomery,X,X/B/C: outside the SFHA,false,1987-04-05,1996-01-20,2,2,39546.75,1,1,0
+NY,Flooding,36059,Nassau,A,A zones: 1% annual chance (SFHA),true,1978-02-06,1996-10-21,758,529,4105862.58,384,118,248
+NY,Flooding,36059,Nassau,D,D: undetermined risk,false,1980-03-21,1984-03-29,6,4,28777.4,1,0,5
+NY,Flooding,36059,Nassau,U,Unknown / not reported,false,1978-02-05,1996-10-19,147,104,271114.76,58,0,89
+NY,Flooding,36059,Nassau,V,V zones: coastal high hazard (SFHA),true,1978-02-06,1996-10-19,10,5,102603.84,3,1,6
+NY,Flooding,36059,Nassau,X,X/B/C: outside the SFHA,false,1978-02-06,1996-10-21,175,121,570974.74,61,15,98
+NY,Flooding,36061,New York,A,A zones: 1% annual chance (SFHA),true,1978-02-06,1996-10-19,48,33,437803.51,29,3,16
+NY,Flooding,36061,New York,U,Unknown / not reported,false,1978-02-06,1985-02-26,27,18,67021.43,17,0,10
+NY,Flooding,36061,New York,V,V zones: coastal high hazard (SFHA),true,1978-02-06,1984-03-29,8,7,61619.51,6,0,2
+NY,Flooding,36061,New York,X,X/B/C: outside the SFHA,false,1978-02-06,1996-10-20,11,7,58073.69,6,2,3
+NY,Flooding,36063,Niagara,A,A zones: 1% annual chance (SFHA),true,1985-02-23,1996-01-19,8,7,17203.03,2,6,0
+NY,Flooding,36065,Oneida,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-01-19,16,13,57665.54,3,3,10
+NY,Flooding,36065,Oneida,U,Unknown / not reported,false,1980-03-21,1981-02-23,23,22,99205.93,9,0,14
+NY,Flooding,36065,Oneida,X,X/B/C: outside the SFHA,false,1980-03-22,1996-01-20,16,13,43644.05,7,3,6
+NY,Flooding,36067,Onondaga,A,A zones: 1% annual chance (SFHA),true,1980-03-22,1996-10-19,38,21,59803.67,3,18,17
+NY,Flooding,36067,Onondaga,U,Unknown / not reported,false,1980-03-21,1984-08-14,4,3,9924.95,3,0,1
+NY,Flooding,36067,Onondaga,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-20,10,6,111042.04,0,8,2
+NY,Flooding,36069,Ontario,A,A zones: 1% annual chance (SFHA),true,1981-02-16,1996-01-20,6,4,7047.59,0,2,4
+NY,Flooding,36069,Ontario,U,Unknown / not reported,false,1981-02-20,1981-02-20,1,0,0.0,0,0,1
+NY,Flooding,36069,Ontario,X,X/B/C: outside the SFHA,false,1987-04-07,1996-01-19,3,0,0.0,0,0,2
+NY,Flooding,36071,Orange,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-01-22,96,77,771630.97,19,37,39
+NY,Flooding,36071,Orange,D,D: undetermined risk,false,1980-03-21,1980-03-21,1,1,197.31,0,0,1
+NY,Flooding,36071,Orange,U,Unknown / not reported,false,1978-02-06,1996-01-19,65,48,194553.73,22,2,41
+NY,Flooding,36071,Orange,X,X/B/C: outside the SFHA,false,1980-03-21,1996-01-20,32,24,170140.69,7,13,12
+NY,Flooding,36075,Oswego,A,A zones: 1% annual chance (SFHA),true,1996-01-19,1996-01-19,4,3,10884.6,0,3,1
+NY,Flooding,36075,Oswego,X,X/B/C: outside the SFHA,false,1996-01-21,1996-01-21,1,1,16473.4,0,1,0
+NY,Flooding,36077,Otsego,A,A zones: 1% annual chance (SFHA),true,1981-02-11,1996-01-21,7,3,4013.57,0,5,2
+NY,Flooding,36077,Otsego,U,Unknown / not reported,false,1981-02-11,1996-01-19,4,2,1096.96,1,0,3
+NY,Flooding,36077,Otsego,X,X/B/C: outside the SFHA,false,1981-02-11,1996-01-20,4,3,16027.01,1,1,2
+NY,Flooding,36079,Putnam,A,A zones: 1% annual chance (SFHA),true,1978-02-06,1996-01-19,3,2,78031.6,1,1,1
+NY,Flooding,36079,Putnam,U,Unknown / not reported,false,1980-03-21,1981-02-22,18,16,32311.6,5,0,13
+NY,Flooding,36079,Putnam,X,X/B/C: outside the SFHA,false,1980-03-21,1996-01-20,5,3,2887.3,0,4,1
+NY,Flooding,36081,Queens,A,A zones: 1% annual chance (SFHA),true,1978-02-06,1996-10-21,80,54,304144.73,37,11,31
+NY,Flooding,36081,Queens,U,Unknown / not reported,false,1978-02-06,1984-03-29,198,148,397348.5,76,0,122
+NY,Flooding,36081,Queens,X,X/B/C: outside the SFHA,false,1980-03-21,1996-10-21,48,38,1011118.0,4,12,29
+NY,Flooding,36083,Rensselaer,A,A zones: 1% annual chance (SFHA),true,1981-02-11,1996-01-21,37,27,191534.6,0,29,8
+NY,Flooding,36083,Rensselaer,U,Unknown / not reported,false,1978-02-06,1980-03-22,3,2,3232.3,3,0,0
+NY,Flooding,36083,Rensselaer,X,X/B/C: outside the SFHA,false,1996-01-19,1996-10-19,10,9,96202.57,0,9,1
+NY,Flooding,36085,Richmond,A,A zones: 1% annual chance (SFHA),true,1978-02-06,1996-10-20,81,39,100194.34,36,12,32
+NY,Flooding,36085,Richmond,U,Unknown / not reported,false,1978-02-05,1996-10-19,1224,897,1670421.53,247,0,974
+NY,Flooding,36085,Richmond,X,X/B/C: outside the SFHA,false,1987-04-04,1996-10-20,24,18,75489.92,4,7,13
+NY,Flooding,36087,Rockland,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-10-19,54,41,199592.47,17,7,29
+NY,Flooding,36087,Rockland,D,D: undetermined risk,false,1980-03-21,1980-03-21,1,1,4300.99,0,0,1
+NY,Flooding,36087,Rockland,U,Unknown / not reported,false,1978-02-06,1996-01-19,94,72,192671.71,29,0,65
+NY,Flooding,36087,Rockland,X,X/B/C: outside the SFHA,false,1978-02-15,1996-10-19,56,43,160648.77,12,4,40
+NY,Flooding,36089,St. Lawrence,A,A zones: 1% annual chance (SFHA),true,1985-02-23,1996-01-19,3,3,50564.94,1,2,0
+NY,Flooding,36089,St. Lawrence,U,Unknown / not reported,false,1981-02-20,1985-02-25,4,3,9933.39,4,0,0
+NY,Flooding,36089,St. Lawrence,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-20,3,3,73039.07,0,3,0
+NY,Flooding,36091,Saratoga,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-01-22,81,70,1494706.59,4,62,14
+NY,Flooding,36091,Saratoga,U,Unknown / not reported,false,1980-03-21,1996-01-19,7,7,37203.27,4,0,3
+NY,Flooding,36091,Saratoga,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-20,10,10,98635.77,0,9,1
+NY,Flooding,36093,Schenectady,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-01-22,39,34,514033.24,4,29,6
+NY,Flooding,36093,Schenectady,U,Unknown / not reported,false,1980-03-21,1981-02-20,14,9,7903.14,4,0,10
+NY,Flooding,36093,Schenectady,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-20,4,3,19150.72,1,3,0
+NY,Flooding,36095,Schoharie,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-01-22,154,142,2058852.89,18,116,18
+NY,Flooding,36095,Schoharie,U,Unknown / not reported,false,1980-03-21,1987-04-06,48,42,191687.07,19,5,24
+NY,Flooding,36095,Schoharie,X,X/B/C: outside the SFHA,false,1987-04-05,1996-01-22,20,20,406352.73,0,18,2
+NY,Flooding,36097,Schuyler,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-19,1,0,0.0,0,0,1
+NY,Flooding,36099,Seneca,A,A zones: 1% annual chance (SFHA),true,1987-04-05,1996-01-19,2,1,1113.56,0,2,0
+NY,Flooding,36101,Steuben,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-10-19,52,41,364969.51,1,27,22
+NY,Flooding,36101,Steuben,U,Unknown / not reported,false,1984-08-13,1984-08-14,2,0,0.0,2,0,0
+NY,Flooding,36101,Steuben,X,X/B/C: outside the SFHA,false,1980-10-26,1996-01-19,31,22,151727.85,5,17,9
+NY,Flooding,36103,Suffolk,A,A zones: 1% annual chance (SFHA),true,1978-02-05,1996-10-21,932,659,4943746.4,532,89,304
+NY,Flooding,36103,Suffolk,D,D: undetermined risk,false,1980-03-21,1980-03-21,1,1,2115.0,0,0,1
+NY,Flooding,36103,Suffolk,U,Unknown / not reported,false,1978-02-05,1984-03-29,102,70,149372.98,57,0,45
+NY,Flooding,36103,Suffolk,V,V zones: coastal high hazard (SFHA),true,1978-02-06,1996-10-19,128,93,658057.83,84,5,37
+NY,Flooding,36103,Suffolk,X,X/B/C: outside the SFHA,false,1978-02-05,1996-10-21,284,179,1027845.53,149,12,120
+NY,Flooding,36105,Sullivan,A,A zones: 1% annual chance (SFHA),true,1981-02-11,1996-01-20,23,16,200643.02,0,12,11
+NY,Flooding,36105,Sullivan,U,Unknown / not reported,false,1980-03-21,1996-01-19,15,13,39657.05,5,0,10
+NY,Flooding,36105,Sullivan,X,X/B/C: outside the SFHA,false,1981-02-15,1996-01-20,13,12,102390.55,1,7,5
+NY,Flooding,36107,Tioga,A,A zones: 1% annual chance (SFHA),true,1996-01-19,1996-01-21,49,39,304664.94,0,27,22
+NY,Flooding,36107,Tioga,U,Unknown / not reported,false,1981-02-15,1996-01-19,2,2,7241.75,0,0,2
+NY,Flooding,36107,Tioga,X,X/B/C: outside the SFHA,false,1996-01-18,1996-01-19,13,12,157690.94,0,8,5
+NY,Flooding,36109,Tompkins,A,A zones: 1% annual chance (SFHA),true,1996-01-19,1996-01-20,20,17,479585.7,0,11,9
+NY,Flooding,36109,Tompkins,U,Unknown / not reported,false,1978-02-05,1978-02-10,3,3,4024.88,1,0,2
+NY,Flooding,36109,Tompkins,X,X/B/C: outside the SFHA,false,1985-02-24,1996-01-19,6,4,366459.62,1,3,2
+NY,Flooding,36111,Ulster,A,A zones: 1% annual chance (SFHA),true,1980-03-21,1996-10-19,98,71,718082.27,18,65,14
+NY,Flooding,36111,Ulster,U,Unknown / not reported,false,1978-02-06,1987-04-05,49,35,132939.03,10,9,30
+NY,Flooding,36111,Ulster,X,X/B/C: outside the SFHA,false,1987-04-04,1996-01-20,14,8,118377.25,0,10,4
+NY,Flooding,36113,Warren,A,A zones: 1% annual chance (SFHA),true,1987-03-31,1987-03-31,1,0,0.0,1,0,0
+NY,Flooding,36113,Warren,U,Unknown / not reported,false,1980-03-21,1981-02-24,9,9,89901.75,3,0,6
+NY,Flooding,36113,Warren,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-19,1,1,229.0,0,1,0
+NY,Flooding,36115,Washington,A,A zones: 1% annual chance (SFHA),true,1996-01-19,1996-01-19,3,2,4283.86,0,2,1
+NY,Flooding,36115,Washington,U,Unknown / not reported,false,1981-02-11,1981-02-12,4,4,11115.2,1,0,3
+NY,Flooding,36115,Washington,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-19,2,2,5974.78,0,1,1
+NY,Flooding,36117,Wayne,A,A zones: 1% annual chance (SFHA),true,1996-01-19,1996-01-19,1,1,62.65,0,1,0
+NY,Flooding,36117,Wayne,U,Unknown / not reported,false,1980-03-21,1981-02-20,3,2,3262.27,1,0,2
+NY,Flooding,36117,Wayne,X,X/B/C: outside the SFHA,false,1996-01-19,1996-01-19,1,1,2596.94,0,1,0
+NY,Flooding,36119,Westchester,A,A zones: 1% annual chance (SFHA),true,1978-02-06,1996-10-21,252,202,1813126.0,72,36,140
+NY,Flooding,36119,Westchester,D,D: undetermined risk,false,1980-03-21,1980-03-21,3,3,7586.08,1,0,2
+NY,Flooding,36119,Westchester,U,Unknown / not reported,false,1978-02-05,1996-10-19,162,123,958617.62,73,0,88
+NY,Flooding,36119,Westchester,V,V zones: coastal high hazard (SFHA),true,1978-02-06,1996-10-21,95,80,903567.8,54,11,30
+NY,Flooding,36119,Westchester,X,X/B/C: outside the SFHA,false,1978-02-06,1996-10-21,263,191,1619517.02,66,33,162
+NY,Flooding,36121,Wyoming,A,A zones: 1% annual chance (SFHA),true,1985-02-23,1996-01-19,6,3,4709.63,0,5,1
+NY,Flooding,36121,Wyoming,X,X/B/C: outside the SFHA,false,1996-01-18,1996-01-19,2,1,1905.79,0,2,0
+NY,Flooding,36123,Yates,A,A zones: 1% annual chance (SFHA),true,1984-08-11,1996-01-19,4,3,21203.33,1,3,0
+NY,Flooding,36123,Yates,U,Unknown / not reported,false,1984-08-11,1984-08-11,1,1,17613.39,1,0,0
+NY,Flooding,36123,Yates,X,X/B/C: outside the SFHA,false,1984-08-11,1996-01-19,3,1,743.8,0,2,1
+NY,Flooding,UNKNOWN,Unknown county,A,A zones: 1% annual chance (SFHA),true,1978-02-06,1996-01-20,95,75,459295.31,43,25,27
+NY,Flooding,UNKNOWN,Unknown county,U,Unknown / not reported,false,1978-02-06,1987-04-05,55,43,152014.24,30,12,13
+NY,Flooding,UNKNOWN,Unknown county,V,V zones: coastal high hazard (SFHA),true,1978-02-06,1987-04-04,10,9,170176.8,8,0,2
+NY,Flooding,UNKNOWN,Unknown county,X,X/B/C: outside the SFHA,false,1978-02-06,1996-10-19,16,10,11696.3,12,1,3
+NY,Hurricane Ida,36001,Albany,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-01,1,0,0.0,0,0,0
+NY,Hurricane Ida,36005,Bronx,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-03,118,91,2798940.5,1,19,86
+NY,Hurricane Ida,36005,Bronx,V,V zones: coastal high hazard (SFHA),true,2021-09-01,2021-09-03,12,8,148493.78,1,2,8
+NY,Hurricane Ida,36005,Bronx,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-03,65,58,2763801.71,2,6,53
+NY,Hurricane Ida,36013,Chautauqua,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-01,1,0,0.0,1,0,0
+NY,Hurricane Ida,36027,Dutchess,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-03,57,48,1214261.88,1,17,36
+NY,Hurricane Ida,36027,Dutchess,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-03,16,16,419334.1,0,4,11
+NY,Hurricane Ida,36047,Kings,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-02,67,41,3701077.84,1,4,50
+NY,Hurricane Ida,36047,Kings,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-02,169,126,2292402.94,4,17,120
+NY,Hurricane Ida,36059,Nassau,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-03,68,44,1484115.49,4,11,40
+NY,Hurricane Ida,36059,Nassau,V,V zones: coastal high hazard (SFHA),true,2021-09-01,2021-09-02,7,4,135050.7,0,1,4
+NY,Hurricane Ida,36059,Nassau,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-04,133,102,3982122.19,9,17,90
+NY,Hurricane Ida,36061,New York,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-03,43,20,704026.68,2,3,32
+NY,Hurricane Ida,36061,New York,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-02,52,38,1186188.4,2,2,39
+NY,Hurricane Ida,36071,Orange,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-02,31,28,721818.27,0,13,17
+NY,Hurricane Ida,36071,Orange,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-02,19,18,354294.24,0,6,12
+NY,Hurricane Ida,36079,Putnam,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-01,3,1,110950.0,0,0,2
+NY,Hurricane Ida,36079,Putnam,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-03,5,4,26498.23,0,0,4
+NY,Hurricane Ida,36081,Queens,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-03,68,51,4393486.14,4,7,50
+NY,Hurricane Ida,36081,Queens,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-03,199,179,7479860.49,0,14,181
+NY,Hurricane Ida,36085,Richmond,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-04,171,136,2605988.31,2,22,135
+NY,Hurricane Ida,36085,Richmond,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-04,151,136,2717442.98,7,21,117
+NY,Hurricane Ida,36087,Rockland,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-02,60,55,3724992.72,0,19,39
+NY,Hurricane Ida,36087,Rockland,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-02,37,33,1096807.95,0,5,30
+NY,Hurricane Ida,36103,Suffolk,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-02,12,8,180040.66,0,1,7
+NY,Hurricane Ida,36103,Suffolk,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-02,56,41,1897750.26,2,4,41
+NY,Hurricane Ida,36105,Sullivan,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-01,2,1,12358.63,0,1,1
+NY,Hurricane Ida,36105,Sullivan,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-02,2,2,28135.01,0,1,1
+NY,Hurricane Ida,36111,Ulster,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-02,3,2,14217.26,0,0,2
+NY,Hurricane Ida,36119,Westchester,A,A zones: 1% annual chance (SFHA),true,2021-09-01,2021-09-04,1057,992,81383254.88,7,458,571
+NY,Hurricane Ida,36119,Westchester,V,V zones: coastal high hazard (SFHA),true,2021-09-01,2021-09-01,2,2,59405.82,0,0,2
+NY,Hurricane Ida,36119,Westchester,X,X/B/C: outside the SFHA,false,2021-09-01,2021-09-04,668,588,23692620.15,28,154,445
+NY,Hurricane Irene,36001,Albany,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-04,54,42,885810.0,1,31,19
+NY,Hurricane Irene,36001,Albany,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-28,28,22,930526.85,1,11,11
+NY,Hurricane Irene,36005,Bronx,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-29,66,47,546855.6,23,8,28
+NY,Hurricane Irene,36005,Bronx,V,V zones: coastal high hazard (SFHA),true,2011-08-27,2011-08-28,8,5,79606.99,3,3,2
+NY,Hurricane Irene,36005,Bronx,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-28,31,17,227274.12,2,2,21
+NY,Hurricane Irene,36007,Broome,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-03,13,6,186238.35,0,7,3
+NY,Hurricane Irene,36007,Broome,X,X/B/C: outside the SFHA,false,2011-08-28,2011-09-03,16,12,620310.57,0,11,3
+NY,Hurricane Irene,36015,Chemung,A,A zones: 1% annual chance (SFHA),true,2011-08-28,2011-08-28,1,0,0.0,0,0,1
+NY,Hurricane Irene,36017,Chenango,A,A zones: 1% annual chance (SFHA),true,2011-08-28,2011-09-03,5,2,10632.04,0,1,2
+NY,Hurricane Irene,36017,Chenango,X,X/B/C: outside the SFHA,false,2011-08-31,2011-09-02,2,1,10878.65,0,2,0
+NY,Hurricane Irene,36019,Clinton,A,A zones: 1% annual chance (SFHA),true,2011-08-28,2011-08-28,7,6,308285.42,0,4,3
+NY,Hurricane Irene,36019,Clinton,X,X/B/C: outside the SFHA,false,2011-08-28,2011-08-29,5,5,297569.14,0,2,1
+NY,Hurricane Irene,36021,Columbia,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-29,25,20,404479.22,0,11,14
+NY,Hurricane Irene,36021,Columbia,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-29,10,10,155667.19,0,8,2
+NY,Hurricane Irene,36025,Delaware,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-31,101,94,6196366.68,0,28,72
+NY,Hurricane Irene,36025,Delaware,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-29,26,23,506593.73,0,9,13
+NY,Hurricane Irene,36027,Dutchess,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-30,106,100,2816144.35,2,55,44
+NY,Hurricane Irene,36027,Dutchess,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-29,52,43,629937.29,0,19,25
+NY,Hurricane Irene,36031,Essex,A,A zones: 1% annual chance (SFHA),true,2011-08-28,2011-08-31,42,38,1805440.43,1,23,17
+NY,Hurricane Irene,36031,Essex,X,X/B/C: outside the SFHA,false,2011-08-28,2011-08-29,27,24,1672431.63,1,16,8
+NY,Hurricane Irene,36035,Fulton,A,A zones: 1% annual chance (SFHA),true,2011-08-29,2011-09-04,2,0,0.0,0,1,1
+NY,Hurricane Irene,36035,Fulton,X,X/B/C: outside the SFHA,false,2011-08-28,2011-08-28,1,1,9978.56,0,0,1
+NY,Hurricane Irene,36039,Greene,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-30,182,167,11071092.47,2,114,53
+NY,Hurricane Irene,36039,Greene,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-29,43,38,1550847.16,0,15,25
+NY,Hurricane Irene,36043,Herkimer,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-04,12,11,94044.54,0,8,4
+NY,Hurricane Irene,36043,Herkimer,X,X/B/C: outside the SFHA,false,2011-08-28,2011-08-28,1,1,4049.27,0,0,1
+NY,Hurricane Irene,36047,Kings,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-29,145,107,1719783.04,49,16,59
+NY,Hurricane Irene,36047,Kings,X,X/B/C: outside the SFHA,false,2011-08-27,2011-09-03,87,58,756337.52,22,9,41
+NY,Hurricane Irene,36053,Madison,X,X/B/C: outside the SFHA,false,2011-08-28,2011-08-28,1,0,0.0,0,0,0
+NY,Hurricane Irene,36057,Montgomery,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-30,28,27,2010554.2,0,17,7
+NY,Hurricane Irene,36057,Montgomery,X,X/B/C: outside the SFHA,false,2011-08-28,2011-08-29,18,18,529160.02,0,12,5
+NY,Hurricane Irene,36059,Nassau,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-04,4819,4230,112305987.14,2533,472,1532
+NY,Hurricane Irene,36059,Nassau,V,V zones: coastal high hazard (SFHA),true,2011-08-27,2011-08-28,19,8,114309.97,10,1,6
+NY,Hurricane Irene,36059,Nassau,X,X/B/C: outside the SFHA,false,2011-08-27,2011-09-04,1243,977,13579807.54,463,111,572
+NY,Hurricane Irene,36061,New York,A,A zones: 1% annual chance (SFHA),true,2011-08-28,2011-09-02,47,19,818738.64,6,2,36
+NY,Hurricane Irene,36061,New York,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-31,17,5,147519.63,0,1,15
+NY,Hurricane Irene,36065,Oneida,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-28,56,47,1499494.06,1,34,16
+NY,Hurricane Irene,36065,Oneida,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-28,7,5,72915.44,0,4,2
+NY,Hurricane Irene,36067,Onondaga,X,X/B/C: outside the SFHA,false,2011-08-29,2011-08-29,1,0,0.0,0,0,0
+NY,Hurricane Irene,36071,Orange,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-04,337,285,9067817.7,10,188,115
+NY,Hurricane Irene,36071,Orange,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-31,167,139,3700109.16,5,91,60
+NY,Hurricane Irene,36077,Otsego,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-29,6,5,81085.19,0,5,1
+NY,Hurricane Irene,36077,Otsego,X,X/B/C: outside the SFHA,false,2011-08-28,2011-08-28,7,5,74288.2,0,4,3
+NY,Hurricane Irene,36079,Putnam,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-04,27,24,601099.12,0,19,6
+NY,Hurricane Irene,36079,Putnam,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-28,24,17,299252.04,0,9,13
+NY,Hurricane Irene,36081,Queens,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-04,916,786,10239351.49,496,81,245
+NY,Hurricane Irene,36081,Queens,X,X/B/C: outside the SFHA,false,2011-08-27,2011-09-03,307,248,3902911.01,140,28,104
+NY,Hurricane Irene,36083,Rensselaer,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-02,129,104,2237296.86,1,73,40
+NY,Hurricane Irene,36083,Rensselaer,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-29,12,12,385013.5,2,4,5
+NY,Hurricane Irene,36085,Richmond,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-03,510,377,2994656.8,149,48,277
+NY,Hurricane Irene,36085,Richmond,V,V zones: coastal high hazard (SFHA),true,2011-08-28,2011-08-28,1,1,4888.01,0,0,1
+NY,Hurricane Irene,36085,Richmond,X,X/B/C: outside the SFHA,false,2011-08-27,2011-09-04,190,158,1375361.82,29,22,123
+NY,Hurricane Irene,36087,Rockland,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-31,251,238,9761812.5,17,162,57
+NY,Hurricane Irene,36087,Rockland,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-30,134,116,4319955.72,4,62,51
+NY,Hurricane Irene,36089,St. Lawrence,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-27,1,0,0.0,0,1,0
+NY,Hurricane Irene,36091,Saratoga,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-04,142,121,4187508.02,5,61,67
+NY,Hurricane Irene,36091,Saratoga,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-29,13,12,223277.25,1,8,4
+NY,Hurricane Irene,36093,Schenectady,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-01,86,82,5361656.5,5,51,21
+NY,Hurricane Irene,36093,Schenectady,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-30,34,27,744865.8,0,13,19
+NY,Hurricane Irene,36095,Schoharie,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-03,246,231,20482172.98,5,162,65
+NY,Hurricane Irene,36095,Schoharie,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-29,63,58,6949874.08,2,42,14
+NY,Hurricane Irene,36101,Steuben,A,A zones: 1% annual chance (SFHA),true,2011-08-28,2011-09-02,2,0,0.0,0,0,0
+NY,Hurricane Irene,36103,Suffolk,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-04,1755,1475,41029240.89,966,142,554
+NY,Hurricane Irene,36103,Suffolk,V,V zones: coastal high hazard (SFHA),true,2011-08-27,2011-08-29,93,60,1615980.12,50,6,32
+NY,Hurricane Irene,36103,Suffolk,X,X/B/C: outside the SFHA,false,2011-08-27,2011-09-04,303,206,4217946.56,116,22,134
+NY,Hurricane Irene,36105,Sullivan,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-28,43,35,584197.52,2,27,12
+NY,Hurricane Irene,36105,Sullivan,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-29,29,25,449177.06,0,19,9
+NY,Hurricane Irene,36107,Tioga,A,A zones: 1% annual chance (SFHA),true,2011-08-28,2011-09-04,9,5,170625.73,0,6,1
+NY,Hurricane Irene,36107,Tioga,X,X/B/C: outside the SFHA,false,2011-08-28,2011-09-01,2,0,0.0,0,1,0
+NY,Hurricane Irene,36111,Ulster,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-02,291,257,12052679.79,4,162,113
+NY,Hurricane Irene,36111,Ulster,X,X/B/C: outside the SFHA,false,2011-08-27,2011-09-03,132,113,4419262.25,5,68,52
+NY,Hurricane Irene,36113,Warren,A,A zones: 1% annual chance (SFHA),true,2011-08-28,2011-08-28,1,0,0.0,0,0,1
+NY,Hurricane Irene,36113,Warren,X,X/B/C: outside the SFHA,false,2011-08-27,2011-08-28,2,2,95364.03,0,1,1
+NY,Hurricane Irene,36115,Washington,A,A zones: 1% annual chance (SFHA),true,2011-08-28,2011-08-29,13,12,336283.75,0,10,2
+NY,Hurricane Irene,36115,Washington,X,X/B/C: outside the SFHA,false,2011-08-28,2011-08-28,10,10,195059.36,0,4,6
+NY,Hurricane Irene,36119,Westchester,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-09-02,695,588,23721430.23,46,339,288
+NY,Hurricane Irene,36119,Westchester,V,V zones: coastal high hazard (SFHA),true,2011-08-27,2011-08-30,5,5,76946.64,4,0,1
+NY,Hurricane Irene,36119,Westchester,X,X/B/C: outside the SFHA,false,2011-08-27,2011-09-04,394,344,8046922.61,37,139,196
+NY,Hurricane Irene,UNKNOWN,Unknown county,A,A zones: 1% annual chance (SFHA),true,2011-08-27,2011-08-28,7,5,100146.17,2,2,2
+NY,Hurricane Irene,UNKNOWN,Unknown county,X,X/B/C: outside the SFHA,false,2011-08-28,2011-08-28,1,1,8231.66,0,0,1
+NY,Hurricane Sandy,36003,Allegany,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-29,1,1,24330.77,1,0,0
+NY,Hurricane Sandy,36005,Bronx,A,A zones: 1% annual chance (SFHA),true,2012-10-28,2012-10-31,309,259,8812645.6,229,9,28
+NY,Hurricane Sandy,36005,Bronx,V,V zones: coastal high hazard (SFHA),true,2012-10-28,2012-10-30,102,86,2262574.24,79,1,5
+NY,Hurricane Sandy,36005,Bronx,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-31,126,70,1925624.23,66,4,37
+NY,Hurricane Sandy,36009,Cattaraugus,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-30,2,2,14060.3,2,0,0
+NY,Hurricane Sandy,36017,Chenango,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-29,2,1,1000.0,1,0,1
+NY,Hurricane Sandy,36021,Columbia,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-30,3,3,239741.57,0,3,0
+NY,Hurricane Sandy,36021,Columbia,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-29,1,1,13193.32,0,1,0
+NY,Hurricane Sandy,36025,Delaware,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-29,2,0,0.0,0,1,0
+NY,Hurricane Sandy,36025,Delaware,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-29,1,0,0.0,0,0,0
+NY,Hurricane Sandy,36027,Dutchess,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-30,6,5,262773.12,2,0,4
+NY,Hurricane Sandy,36029,Erie,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-29,1,1,142.79,1,0,0
+NY,Hurricane Sandy,36039,Greene,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-30,25,24,1175542.14,11,3,10
+NY,Hurricane Sandy,36039,Greene,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-29,3,1,15016.43,1,0,2
+NY,Hurricane Sandy,36047,Kings,A,A zones: 1% annual chance (SFHA),true,2012-10-28,2012-11-05,2406,2320,225129207.51,1798,68,266
+NY,Hurricane Sandy,36047,Kings,U,Unknown / not reported,false,2012-10-29,2012-10-29,8,7,144367.18,6,1,1
+NY,Hurricane Sandy,36047,Kings,V,V zones: coastal high hazard (SFHA),true,2012-10-29,2012-10-29,3,3,778585.61,1,0,2
+NY,Hurricane Sandy,36047,Kings,X,X/B/C: outside the SFHA,false,2012-10-28,2012-11-06,1147,1066,80689272.89,824,44,110
+NY,Hurricane Sandy,36055,Monroe,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-11-02,4,3,12715.18,1,0,3
+NY,Hurricane Sandy,36059,Nassau,A,A zones: 1% annual chance (SFHA),true,2012-10-28,2012-11-06,18245,17703,1436727100.18,13388,876,1992
+NY,Hurricane Sandy,36059,Nassau,D,D: undetermined risk,false,2012-10-29,2012-10-29,1,1,67451.73,1,0,0
+NY,Hurricane Sandy,36059,Nassau,U,Unknown / not reported,false,2012-10-28,2012-11-01,50,50,1475388.21,38,6,6
+NY,Hurricane Sandy,36059,Nassau,V,V zones: coastal high hazard (SFHA),true,2012-10-29,2012-11-01,121,101,10567531.81,86,4,23
+NY,Hurricane Sandy,36059,Nassau,X,X/B/C: outside the SFHA,false,2012-10-28,2012-11-06,8548,8004,555256339.99,5749,334,1443
+NY,Hurricane Sandy,36061,New York,A,A zones: 1% annual chance (SFHA),true,2012-10-28,2012-11-05,483,345,81732506.68,281,21,89
+NY,Hurricane Sandy,36061,New York,V,V zones: coastal high hazard (SFHA),true,2012-10-29,2012-10-29,2,1,12948.81,0,0,1
+NY,Hurricane Sandy,36061,New York,X,X/B/C: outside the SFHA,false,2012-10-29,2012-11-01,186,102,30128263.66,62,9,75
+NY,Hurricane Sandy,36065,Oneida,U,Unknown / not reported,false,2012-10-29,2012-10-29,1,1,18677.55,0,0,1
+NY,Hurricane Sandy,36071,Orange,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-29,6,3,235128.48,1,1,3
+NY,Hurricane Sandy,36071,Orange,X,X/B/C: outside the SFHA,false,2012-10-28,2012-11-01,8,6,123083.79,1,1,4
+NY,Hurricane Sandy,36075,Oswego,X,X/B/C: outside the SFHA,false,2012-11-02,2012-11-02,1,0,0.0,0,0,0
+NY,Hurricane Sandy,36079,Putnam,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-30,14,14,1642987.91,6,2,6
+NY,Hurricane Sandy,36079,Putnam,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-31,5,5,454767.76,3,0,2
+NY,Hurricane Sandy,36081,Queens,A,A zones: 1% annual chance (SFHA),true,2012-10-28,2012-11-05,4903,4761,396846685.27,3659,148,473
+NY,Hurricane Sandy,36081,Queens,U,Unknown / not reported,false,2012-10-29,2012-10-31,25,24,695840.39,19,1,5
+NY,Hurricane Sandy,36081,Queens,V,V zones: coastal high hazard (SFHA),true,2012-10-29,2012-11-02,13,9,625063.51,9,1,0
+NY,Hurricane Sandy,36081,Queens,X,X/B/C: outside the SFHA,false,2012-10-28,2012-11-05,2716,2589,234799387.07,2120,57,180
+NY,Hurricane Sandy,36083,Rensselaer,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-29,1,1,327781.05,1,0,0
+NY,Hurricane Sandy,36085,Richmond,A,A zones: 1% annual chance (SFHA),true,2012-10-28,2012-11-06,3384,3314,199427343.97,2619,77,286
+NY,Hurricane Sandy,36085,Richmond,U,Unknown / not reported,false,2012-10-29,2012-11-05,20,20,568961.79,15,3,2
+NY,Hurricane Sandy,36085,Richmond,V,V zones: coastal high hazard (SFHA),true,2012-10-29,2012-10-30,19,19,1059771.93,11,2,0
+NY,Hurricane Sandy,36085,Richmond,X,X/B/C: outside the SFHA,false,2012-10-28,2012-10-31,675,644,35974767.52,510,14,58
+NY,Hurricane Sandy,36087,Rockland,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-30,66,61,6900588.42,41,11,9
+NY,Hurricane Sandy,36087,Rockland,U,Unknown / not reported,false,2012-10-29,2012-10-29,3,3,95700.0,1,2,0
+NY,Hurricane Sandy,36087,Rockland,V,V zones: coastal high hazard (SFHA),true,2012-10-29,2012-10-30,2,2,170619.97,0,1,0
+NY,Hurricane Sandy,36087,Rockland,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-30,50,38,3017505.12,27,9,9
+NY,Hurricane Sandy,36093,Schenectady,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-29,1,0,0.0,0,0,0
+NY,Hurricane Sandy,36095,Schoharie,A,A zones: 1% annual chance (SFHA),true,2012-10-28,2012-10-29,3,1,147629.67,0,1,1
+NY,Hurricane Sandy,36103,Suffolk,A,A zones: 1% annual chance (SFHA),true,2012-10-28,2012-11-06,10168,9580,714611230.65,7238,457,1513
+NY,Hurricane Sandy,36103,Suffolk,D,D: undetermined risk,false,2012-10-29,2012-10-29,2,2,22628.99,2,0,0
+NY,Hurricane Sandy,36103,Suffolk,U,Unknown / not reported,false,2012-10-29,2012-10-29,5,4,126437.21,3,2,0
+NY,Hurricane Sandy,36103,Suffolk,V,V zones: coastal high hazard (SFHA),true,2012-10-28,2012-11-06,632,525,40771227.09,418,18,121
+NY,Hurricane Sandy,36103,Suffolk,X,X/B/C: outside the SFHA,false,2012-10-28,2012-11-06,2357,2067,108773677.13,1509,106,481
+NY,Hurricane Sandy,36105,Sullivan,U,Unknown / not reported,false,2012-10-29,2012-10-29,1,1,4571.72,0,0,1
+NY,Hurricane Sandy,36105,Sullivan,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-29,2,0,0.0,0,0,0
+NY,Hurricane Sandy,36111,Ulster,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-30,37,35,2003659.24,14,8,14
+NY,Hurricane Sandy,36111,Ulster,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-29,8,7,254939.92,3,1,4
+NY,Hurricane Sandy,36117,Wayne,V,V zones: coastal high hazard (SFHA),true,2012-10-29,2012-10-29,1,1,24603.0,1,0,0
+NY,Hurricane Sandy,36119,Westchester,A,A zones: 1% annual chance (SFHA),true,2012-10-28,2012-11-05,291,250,16767282.6,200,21,43
+NY,Hurricane Sandy,36119,Westchester,V,V zones: coastal high hazard (SFHA),true,2012-10-28,2012-10-30,39,35,3080188.86,27,1,8
+NY,Hurricane Sandy,36119,Westchester,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-31,108,78,7079405.34,74,5,13
+NY,Hurricane Sandy,UNKNOWN,Unknown county,A,A zones: 1% annual chance (SFHA),true,2012-10-29,2012-10-30,43,40,2375333.5,38,0,2
+NY,Hurricane Sandy,UNKNOWN,Unknown county,V,V zones: coastal high hazard (SFHA),true,2012-10-29,2012-10-29,2,2,285190.55,0,0,2
+NY,Hurricane Sandy,UNKNOWN,Unknown county,X,X/B/C: outside the SFHA,false,2012-10-29,2012-10-30,5,5,217481.45,3,1,1
+NY,Late-September New York Flooding,36005,Bronx,A,A zones: 1% annual chance (SFHA),true,2023-09-29,2023-09-29,8,5,125950.32,0,0,7
+NY,Late-September New York Flooding,36005,Bronx,V,V zones: coastal high hazard (SFHA),true,2023-09-29,2023-09-29,1,1,6571.55,0,0,1
+NY,Late-September New York Flooding,36005,Bronx,X,X/B/C: outside the SFHA,false,2023-09-29,2023-09-30,11,6,89517.9,0,0,10
+NY,Late-September New York Flooding,36047,Kings,A,A zones: 1% annual chance (SFHA),true,2023-09-29,2023-10-01,67,46,1987449.53,2,0,60
+NY,Late-September New York Flooding,36047,Kings,X,X/B/C: outside the SFHA,false,2023-09-29,2023-09-30,105,89,1826067.9,4,2,90
+NY,Late-September New York Flooding,36059,Nassau,A,A zones: 1% annual chance (SFHA),true,2023-09-29,2023-10-01,500,413,6807716.81,9,16,447
+NY,Late-September New York Flooding,36059,Nassau,V,V zones: coastal high hazard (SFHA),true,2023-09-29,2023-09-29,3,3,258878.09,0,0,3
+NY,Late-September New York Flooding,36059,Nassau,X,X/B/C: outside the SFHA,false,2023-09-29,2023-10-01,159,136,4170661.36,2,3,148
+NY,Late-September New York Flooding,36061,New York,A,A zones: 1% annual chance (SFHA),true,2023-09-29,2023-09-29,13,7,398257.6,0,0,11
+NY,Late-September New York Flooding,36061,New York,X,X/B/C: outside the SFHA,false,2023-09-29,2023-09-29,12,9,413121.54,0,1,11
+NY,Late-September New York Flooding,36081,Queens,A,A zones: 1% annual chance (SFHA),true,2023-09-29,2023-09-30,123,102,2321238.69,2,7,109
+NY,Late-September New York Flooding,36081,Queens,X,X/B/C: outside the SFHA,false,2023-09-29,2023-09-30,100,81,1565602.96,2,3,84
+NY,Late-September New York Flooding,36085,Richmond,A,A zones: 1% annual chance (SFHA),true,2023-09-29,2023-09-29,4,4,25631.65,0,0,3
+NY,Late-September New York Flooding,36085,Richmond,X,X/B/C: outside the SFHA,false,2023-09-29,2023-10-01,6,4,37637.49,0,0,6
+NY,Late-September New York Flooding,36087,Rockland,X,X/B/C: outside the SFHA,false,2023-09-29,2023-09-29,2,2,180075.73,0,1,1
+NY,Late-September New York Flooding,36103,Suffolk,A,A zones: 1% annual chance (SFHA),true,2023-09-29,2023-09-30,5,2,25457.33,0,0,5
+NY,Late-September New York Flooding,36103,Suffolk,X,X/B/C: outside the SFHA,false,2023-09-29,2023-09-30,8,6,37052.57,0,0,8
+NY,Late-September New York Flooding,36119,Westchester,A,A zones: 1% annual chance (SFHA),true,2023-09-29,2023-10-01,302,262,12059171.74,2,106,186
+NY,Late-September New York Flooding,36119,Westchester,X,X/B/C: outside the SFHA,false,2023-09-29,2023-10-01,180,161,3929145.81,1,12,158
+NY,Late-September New York Flooding,UNKNOWN,Unknown county,A,A zones: 1% annual chance (SFHA),true,2023-09-29,2023-09-29,1,1,10569.65,0,0,1
+NY,Late-September New York Flooding,UNKNOWN,Unknown county,X,X/B/C: outside the SFHA,false,2023-09-29,2023-09-29,1,1,69508.55,0,0,1
+NY,"The ""Halloween"" Storm",36005,Bronx,A,A zones: 1% annual chance (SFHA),true,1991-10-30,1991-11-01,11,9,65095.31,6,0,4
+NY,"The ""Halloween"" Storm",36005,Bronx,U,Unknown / not reported,false,1991-10-29,1991-10-30,3,3,20517.95,0,0,3
+NY,"The ""Halloween"" Storm",36005,Bronx,V,V zones: coastal high hazard (SFHA),true,1991-10-30,1991-10-30,1,1,15412.0,1,0,0
+NY,"The ""Halloween"" Storm",36005,Bronx,X,X/B/C: outside the SFHA,false,1991-10-30,1991-11-01,5,4,15340.38,5,0,0
+NY,"The ""Halloween"" Storm",36009,Cattaraugus,A,A zones: 1% annual chance (SFHA),true,1991-10-31,1991-10-31,1,0,0.0,0,0,1
+NY,"The ""Halloween"" Storm",36025,Delaware,A,A zones: 1% annual chance (SFHA),true,1991-10-30,1991-10-30,1,0,0.0,1,0,0
+NY,"The ""Halloween"" Storm",36039,Greene,X,X/B/C: outside the SFHA,false,1991-10-30,1991-10-30,1,0,0.0,1,0,0
+NY,"The ""Halloween"" Storm",36047,Kings,A,A zones: 1% annual chance (SFHA),true,1991-10-30,1991-10-31,8,4,18171.82,6,0,2
+NY,"The ""Halloween"" Storm",36047,Kings,X,X/B/C: outside the SFHA,false,1991-10-30,1991-10-31,7,5,48746.79,6,0,1
+NY,"The ""Halloween"" Storm",36059,Nassau,A,A zones: 1% annual chance (SFHA),true,1991-10-29,1991-11-01,1038,865,9680837.11,652,70,304
+NY,"The ""Halloween"" Storm",36059,Nassau,D,D: undetermined risk,false,1991-10-30,1991-10-31,3,2,13038.44,2,0,1
+NY,"The ""Halloween"" Storm",36059,Nassau,U,Unknown / not reported,false,1991-10-30,1991-10-31,7,7,53894.75,4,0,3
+NY,"The ""Halloween"" Storm",36059,Nassau,V,V zones: coastal high hazard (SFHA),true,1991-10-30,1991-10-31,2,2,8377.16,0,0,2
+NY,"The ""Halloween"" Storm",36059,Nassau,X,X/B/C: outside the SFHA,false,1991-10-30,1991-11-01,94,64,737951.93,50,11,32
+NY,"The ""Halloween"" Storm",36061,New York,A,A zones: 1% annual chance (SFHA),true,1991-10-30,1991-10-31,22,19,177345.96,16,1,5
+NY,"The ""Halloween"" Storm",36061,New York,V,V zones: coastal high hazard (SFHA),true,1991-10-30,1991-10-31,2,2,4756.43,2,0,0
+NY,"The ""Halloween"" Storm",36061,New York,X,X/B/C: outside the SFHA,false,1991-10-31,1991-10-31,1,0,0.0,1,0,0
+NY,"The ""Halloween"" Storm",36081,Queens,A,A zones: 1% annual chance (SFHA),true,1991-10-29,1991-10-31,81,67,391928.25,40,9,30
+NY,"The ""Halloween"" Storm",36081,Queens,U,Unknown / not reported,false,1991-10-31,1991-10-31,1,0,0.0,0,0,1
+NY,"The ""Halloween"" Storm",36081,Queens,V,V zones: coastal high hazard (SFHA),true,1991-10-30,1991-10-30,1,1,192852.0,1,0,0
+NY,"The ""Halloween"" Storm",36081,Queens,X,X/B/C: outside the SFHA,false,1991-10-30,1991-10-31,22,16,129687.26,9,2,11
+NY,"The ""Halloween"" Storm",36083,Rensselaer,A,A zones: 1% annual chance (SFHA),true,1991-10-31,1991-10-31,1,1,33029.1,1,0,0
+NY,"The ""Halloween"" Storm",36085,Richmond,A,A zones: 1% annual chance (SFHA),true,1991-10-30,1991-10-31,2,2,6747.2,0,1,1
+NY,"The ""Halloween"" Storm",36087,Rockland,A,A zones: 1% annual chance (SFHA),true,1991-10-30,1991-10-31,2,2,7373.15,2,0,0
+NY,"The ""Halloween"" Storm",36087,Rockland,X,X/B/C: outside the SFHA,false,1991-10-30,1991-10-30,2,1,50093.92,0,0,2
+NY,"The ""Halloween"" Storm",36103,Suffolk,A,A zones: 1% annual chance (SFHA),true,1991-10-29,1991-11-01,1694,1419,17669544.8,867,209,612
+NY,"The ""Halloween"" Storm",36103,Suffolk,D,D: undetermined risk,false,1991-10-30,1991-10-30,1,1,10904.26,1,0,0
+NY,"The ""Halloween"" Storm",36103,Suffolk,U,Unknown / not reported,false,1991-10-30,1991-10-30,3,2,61030.12,3,0,0
+NY,"The ""Halloween"" Storm",36103,Suffolk,V,V zones: coastal high hazard (SFHA),true,1991-10-29,1991-11-01,139,109,3691522.84,66,12,60
+NY,"The ""Halloween"" Storm",36103,Suffolk,X,X/B/C: outside the SFHA,false,1991-10-29,1991-11-01,287,195,1943833.06,169,16,96
+NY,"The ""Halloween"" Storm",36111,Ulster,A,A zones: 1% annual chance (SFHA),true,1991-10-30,1991-10-30,1,0,0.0,1,0,0
+NY,"The ""Halloween"" Storm",36115,Washington,X,X/B/C: outside the SFHA,false,1991-10-31,1991-10-31,1,1,13182.36,0,0,1
+NY,"The ""Halloween"" Storm",36119,Westchester,A,A zones: 1% annual chance (SFHA),true,1991-10-30,1991-10-31,11,11,43724.27,10,0,1
+NY,"The ""Halloween"" Storm",36119,Westchester,V,V zones: coastal high hazard (SFHA),true,1991-10-30,1991-10-31,15,14,85202.3,2,2,11
+NY,"The ""Halloween"" Storm",36119,Westchester,X,X/B/C: outside the SFHA,false,1991-10-30,1991-10-31,9,7,48075.75,6,0,3
+NY,"The ""Halloween"" Storm",UNKNOWN,Unknown county,A,A zones: 1% annual chance (SFHA),true,1991-10-29,1991-10-31,13,12,182724.71,8,1,4
+NY,"The ""Halloween"" Storm",UNKNOWN,Unknown county,V,V zones: coastal high hazard (SFHA),true,1991-10-30,1991-10-30,2,2,36814.74,0,0,2
+NY,"The ""Halloween"" Storm",UNKNOWN,Unknown county,X,X/B/C: outside the SFHA,false,1991-10-31,1991-10-31,1,1,984.0,0,0,1
+NY,Torrential rain,36001,Albany,A,A zones: 1% annual chance (SFHA),true,2005-10-11,2005-10-11,1,0,0.0,0,0,1
+NY,Torrential rain,36001,Albany,X,X/B/C: outside the SFHA,false,2005-04-03,2005-04-03,2,2,54490.99,0,1,0
+NY,Torrential rain,36003,Allegany,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-02,1,1,26968.66,0,0,0
+NY,Torrential rain,36005,Bronx,A,A zones: 1% annual chance (SFHA),true,2005-10-10,2005-10-17,14,9,32951.15,1,0,12
+NY,Torrential rain,36005,Bronx,V,V zones: coastal high hazard (SFHA),true,2005-04-08,2005-10-14,2,1,13747.68,0,0,2
+NY,Torrential rain,36005,Bronx,X,X/B/C: outside the SFHA,false,2005-10-10,2005-10-14,2,2,10918.08,1,0,1
+NY,Torrential rain,36007,Broome,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-04,100,90,1557803.87,2,43,26
+NY,Torrential rain,36007,Broome,U,Unknown / not reported,false,2005-04-02,2005-04-03,5,5,13734.23,0,1,4
+NY,Torrential rain,36007,Broome,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-04,54,50,1032112.81,1,22,22
+NY,Torrential rain,36011,Cayuga,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-06,5,2,14056.83,0,1,3
+NY,Torrential rain,36011,Cayuga,X,X/B/C: outside the SFHA,false,2005-04-04,2005-04-04,1,1,5177.05,0,0,0
+NY,Torrential rain,36015,Chemung,X,X/B/C: outside the SFHA,false,2005-04-03,2005-04-03,1,1,9361.67,0,0,0
+NY,Torrential rain,36017,Chenango,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-04,42,31,333275.58,0,13,19
+NY,Torrential rain,36017,Chenango,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-03,18,15,335704.61,2,9,4
+NY,Torrential rain,36021,Columbia,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-10-09,7,7,67517.9,0,4,3
+NY,Torrential rain,36021,Columbia,X,X/B/C: outside the SFHA,false,2005-04-05,2005-10-15,2,2,6149.8,0,0,2
+NY,Torrential rain,36023,Cortland,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-04,84,67,546443.77,0,30,34
+NY,Torrential rain,36023,Cortland,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-04,12,9,636069.29,0,4,6
+NY,Torrential rain,36025,Delaware,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-05,56,46,553751.81,0,12,35
+NY,Torrential rain,36025,Delaware,U,Unknown / not reported,false,2005-04-02,2005-04-03,3,3,36362.04,0,0,3
+NY,Torrential rain,36025,Delaware,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-04,20,16,197233.48,0,5,10
+NY,Torrential rain,36027,Dutchess,A,A zones: 1% annual chance (SFHA),true,2005-10-08,2005-10-15,33,30,443367.76,4,4,21
+NY,Torrential rain,36027,Dutchess,X,X/B/C: outside the SFHA,false,2005-10-08,2005-10-15,20,16,216227.38,3,4,10
+NY,Torrential rain,36035,Fulton,X,X/B/C: outside the SFHA,false,2005-04-03,2005-04-03,1,1,3907.61,0,1,0
+NY,Torrential rain,36039,Greene,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-07,13,9,94956.58,1,7,5
+NY,Torrential rain,36039,Greene,X,X/B/C: outside the SFHA,false,2005-04-02,2005-10-14,8,6,138085.42,0,1,5
+NY,Torrential rain,36045,Jefferson,X,X/B/C: outside the SFHA,false,2005-04-02,2005-10-14,2,0,0.0,1,0,0
+NY,Torrential rain,36047,Kings,A,A zones: 1% annual chance (SFHA),true,2005-10-12,2005-10-14,3,2,10188.89,0,0,3
+NY,Torrential rain,36047,Kings,X,X/B/C: outside the SFHA,false,2005-10-08,2005-10-14,5,3,18851.58,0,0,4
+NY,Torrential rain,36051,Livingston,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-02,1,1,6516.3,0,0,1
+NY,Torrential rain,36053,Madison,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-04-03,1,1,3590.26,0,0,0
+NY,Torrential rain,36055,Monroe,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-04-03,6,3,61269.1,0,2,1
+NY,Torrential rain,36055,Monroe,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-02,1,1,2384.71,0,0,1
+NY,Torrential rain,36057,Montgomery,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-04-04,4,3,31705.3,0,1,0
+NY,Torrential rain,36059,Nassau,A,A zones: 1% annual chance (SFHA),true,2005-10-07,2005-10-18,1357,1076,8556322.05,200,43,936
+NY,Torrential rain,36059,Nassau,X,X/B/C: outside the SFHA,false,2005-04-02,2005-10-18,649,548,4145917.34,142,27,390
+NY,Torrential rain,36061,New York,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-10-12,3,2,12859.54,0,1,1
+NY,Torrential rain,36061,New York,X,X/B/C: outside the SFHA,false,2005-04-03,2005-04-03,1,1,32597.75,0,0,0
+NY,Torrential rain,36063,Niagara,X,X/B/C: outside the SFHA,false,2005-04-04,2005-04-04,1,1,4673.63,0,0,1
+NY,Torrential rain,36065,Oneida,X,X/B/C: outside the SFHA,false,2005-04-03,2005-04-03,1,0,0.0,0,1,0
+NY,Torrential rain,36067,Onondaga,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-08,8,6,91745.37,0,5,2
+NY,Torrential rain,36067,Onondaga,X,X/B/C: outside the SFHA,false,2005-04-03,2005-04-07,3,2,58271.05,0,0,2
+NY,Torrential rain,36071,Orange,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-10-15,88,83,2077289.33,5,15,52
+NY,Torrential rain,36071,Orange,U,Unknown / not reported,false,2005-04-02,2005-04-03,2,2,40271.6,0,0,2
+NY,Torrential rain,36071,Orange,X,X/B/C: outside the SFHA,false,2005-04-02,2005-10-15,55,51,1328898.48,4,7,33
+NY,Torrential rain,36075,Oswego,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-04-03,2,1,31770.03,0,0,0
+NY,Torrential rain,36077,Otsego,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-04-04,3,2,12836.55,0,1,1
+NY,Torrential rain,36077,Otsego,X,X/B/C: outside the SFHA,false,2005-04-03,2005-04-03,1,1,20142.52,0,0,0
+NY,Torrential rain,36079,Putnam,A,A zones: 1% annual chance (SFHA),true,2005-10-13,2005-10-13,1,1,5159.33,0,0,1
+NY,Torrential rain,36079,Putnam,X,X/B/C: outside the SFHA,false,2005-04-02,2005-10-15,3,2,22898.86,1,0,2
+NY,Torrential rain,36081,Queens,A,A zones: 1% annual chance (SFHA),true,2005-10-07,2005-10-18,155,118,906006.57,24,2,108
+NY,Torrential rain,36081,Queens,X,X/B/C: outside the SFHA,false,2005-10-08,2005-10-17,84,69,535884.69,20,5,54
+NY,Torrential rain,36083,Rensselaer,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-10-09,6,2,36613.32,0,1,4
+NY,Torrential rain,36085,Richmond,A,A zones: 1% annual chance (SFHA),true,2005-10-08,2005-10-14,7,4,13617.43,1,0,5
+NY,Torrential rain,36085,Richmond,X,X/B/C: outside the SFHA,false,2005-10-12,2005-10-14,2,2,7225.92,0,0,1
+NY,Torrential rain,36087,Rockland,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-10-12,11,7,34327.59,1,4,5
+NY,Torrential rain,36087,Rockland,X,X/B/C: outside the SFHA,false,2005-04-02,2005-10-14,17,13,280257.85,3,1,7
+NY,Torrential rain,36091,Saratoga,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-05,11,10,75797.29,0,1,10
+NY,Torrential rain,36091,Saratoga,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-03,2,1,8387.74,0,1,0
+NY,Torrential rain,36093,Schenectady,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-04,7,7,85843.1,1,1,5
+NY,Torrential rain,36093,Schenectady,X,X/B/C: outside the SFHA,false,2005-04-03,2005-04-03,2,2,22076.27,0,2,0
+NY,Torrential rain,36095,Schoharie,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-05,31,28,320535.18,0,9,19
+NY,Torrential rain,36095,Schoharie,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-03,9,9,186420.44,0,4,5
+NY,Torrential rain,36101,Steuben,A,A zones: 1% annual chance (SFHA),true,2005-04-05,2005-04-05,1,1,7346.0,0,0,1
+NY,Torrential rain,36103,Suffolk,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-10-18,882,724,7994166.15,156,52,601
+NY,Torrential rain,36103,Suffolk,D,D: undetermined risk,false,2005-10-14,2005-10-14,1,0,0.0,0,0,1
+NY,Torrential rain,36103,Suffolk,V,V zones: coastal high hazard (SFHA),true,2005-10-10,2005-10-17,16,8,143969.61,5,0,8
+NY,Torrential rain,36103,Suffolk,X,X/B/C: outside the SFHA,false,2005-04-04,2005-10-18,569,494,4876677.04,134,36,357
+NY,Torrential rain,36105,Sullivan,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-10-18,81,73,1014199.61,1,19,29
+NY,Torrential rain,36105,Sullivan,U,Unknown / not reported,false,2005-04-02,2005-04-03,8,8,127431.6,0,1,6
+NY,Torrential rain,36105,Sullivan,X,X/B/C: outside the SFHA,false,2005-04-02,2005-10-08,36,34,551568.93,4,8,6
+NY,Torrential rain,36107,Tioga,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-04-05,113,105,1618086.28,2,30,42
+NY,Torrential rain,36107,Tioga,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-05,23,19,402095.18,0,10,11
+NY,Torrential rain,36109,Tompkins,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-04-03,1,1,7936.69,0,1,0
+NY,Torrential rain,36109,Tompkins,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-02,2,1,5621.0,1,0,0
+NY,Torrential rain,36111,Ulster,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-10-17,132,119,4353973.74,6,31,64
+NY,Torrential rain,36111,Ulster,U,Unknown / not reported,false,2005-04-03,2005-04-03,1,1,18370.25,0,0,1
+NY,Torrential rain,36111,Ulster,X,X/B/C: outside the SFHA,false,2005-04-02,2005-10-14,43,42,1145336.08,3,12,21
+NY,Torrential rain,36117,Wayne,A,A zones: 1% annual chance (SFHA),true,2005-04-03,2005-04-03,1,1,29749.36,0,1,0
+NY,Torrential rain,36119,Westchester,A,A zones: 1% annual chance (SFHA),true,2005-04-02,2005-10-17,13,11,95607.78,3,2,6
+NY,Torrential rain,36119,Westchester,X,X/B/C: outside the SFHA,false,2005-04-02,2005-10-15,15,11,75738.46,4,3,3
+NY,Torrential rain,UNKNOWN,Unknown county,X,X/B/C: outside the SFHA,false,2005-04-02,2005-04-02,1,1,4989.94,0,0,1
+NY,Tropical Storm Lee,36001,Albany,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-05,1,0,0.0,0,1,0
+NY,Tropical Storm Lee,36001,Albany,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-07,1,1,15739.52,0,0,1
+NY,Tropical Storm Lee,36005,Bronx,A,A zones: 1% annual chance (SFHA),true,2011-09-06,2011-09-20,4,1,4327.88,0,2,1
+NY,Tropical Storm Lee,36005,Bronx,X,X/B/C: outside the SFHA,false,2011-09-05,2011-09-11,3,2,3799.76,0,1,2
+NY,Tropical Storm Lee,36007,Broome,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-14,470,449,34854570.55,9,297,154
+NY,Tropical Storm Lee,36007,Broome,X,X/B/C: outside the SFHA,false,2011-09-05,2011-09-20,883,833,56752144.8,30,545,286
+NY,Tropical Storm Lee,36013,Chautauqua,A,A zones: 1% annual chance (SFHA),true,2011-09-08,2011-09-08,1,1,33045.86,0,1,0
+NY,Tropical Storm Lee,36015,Chemung,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-08,26,24,662222.09,1,13,11
+NY,Tropical Storm Lee,36015,Chemung,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-08,7,7,193610.32,0,4,3
+NY,Tropical Storm Lee,36017,Chenango,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-12,135,125,3347175.62,3,76,53
+NY,Tropical Storm Lee,36017,Chenango,X,X/B/C: outside the SFHA,false,2011-09-05,2011-09-14,59,57,1571230.52,1,35,23
+NY,Tropical Storm Lee,36021,Columbia,A,A zones: 1% annual chance (SFHA),true,2011-09-06,2011-09-08,4,4,71042.28,0,1,3
+NY,Tropical Storm Lee,36021,Columbia,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-08,3,2,12236.58,0,0,2
+NY,Tropical Storm Lee,36023,Cortland,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-07,1,1,19588.75,0,1,0
+NY,Tropical Storm Lee,36023,Cortland,X,X/B/C: outside the SFHA,false,2011-09-08,2011-09-08,1,1,49563.94,0,1,0
+NY,Tropical Storm Lee,36025,Delaware,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-12,208,200,9238544.49,1,94,111
+NY,Tropical Storm Lee,36025,Delaware,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-08,30,23,351209.56,0,15,13
+NY,Tropical Storm Lee,36027,Dutchess,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-08,9,6,50688.44,0,3,5
+NY,Tropical Storm Lee,36027,Dutchess,X,X/B/C: outside the SFHA,false,2011-09-05,2011-09-08,7,5,51326.09,0,2,2
+NY,Tropical Storm Lee,36035,Fulton,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-08,7,4,25906.79,0,4,3
+NY,Tropical Storm Lee,36039,Greene,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-08,2,0,0.0,0,0,1
+NY,Tropical Storm Lee,36043,Herkimer,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-19,27,20,107305.16,0,16,10
+NY,Tropical Storm Lee,36043,Herkimer,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-08,4,4,67718.56,0,3,1
+NY,Tropical Storm Lee,36047,Kings,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-10,2,2,37400.32,1,0,1
+NY,Tropical Storm Lee,36053,Madison,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-07,1,0,0.0,0,0,1
+NY,Tropical Storm Lee,36053,Madison,X,X/B/C: outside the SFHA,false,2011-09-06,2011-09-07,2,2,6288.15,0,1,0
+NY,Tropical Storm Lee,36057,Montgomery,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-08,15,8,392894.82,0,4,11
+NY,Tropical Storm Lee,36057,Montgomery,X,X/B/C: outside the SFHA,false,2011-09-05,2011-09-09,5,1,4726.75,0,2,2
+NY,Tropical Storm Lee,36059,Nassau,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-22,31,18,210392.92,9,5,15
+NY,Tropical Storm Lee,36059,Nassau,X,X/B/C: outside the SFHA,false,2011-09-05,2011-09-19,11,6,53941.25,4,1,4
+NY,Tropical Storm Lee,36061,New York,A,A zones: 1% annual chance (SFHA),true,2011-09-19,2011-09-19,1,0,0.0,0,0,1
+NY,Tropical Storm Lee,36065,Oneida,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-08,85,64,586802.3,0,47,31
+NY,Tropical Storm Lee,36065,Oneida,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-08,9,8,391200.81,0,7,2
+NY,Tropical Storm Lee,36067,Onondaga,X,X/B/C: outside the SFHA,false,2011-09-08,2011-09-08,1,0,0.0,0,0,1
+NY,Tropical Storm Lee,36071,Orange,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-09,30,18,309759.53,0,14,14
+NY,Tropical Storm Lee,36071,Orange,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-20,14,11,75957.33,0,2,8
+NY,Tropical Storm Lee,36075,Oswego,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-08,5,5,572552.77,0,4,1
+NY,Tropical Storm Lee,36077,Otsego,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-21,113,91,1777962.82,0,32,79
+NY,Tropical Storm Lee,36077,Otsego,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-08,35,27,593284.95,0,15,17
+NY,Tropical Storm Lee,36081,Queens,A,A zones: 1% annual chance (SFHA),true,2011-09-06,2011-09-21,7,5,31758.49,3,2,2
+NY,Tropical Storm Lee,36081,Queens,X,X/B/C: outside the SFHA,false,2011-09-06,2011-09-11,10,8,57895.96,4,0,5
+NY,Tropical Storm Lee,36083,Rensselaer,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-08,2,2,27271.91,0,2,0
+NY,Tropical Storm Lee,36083,Rensselaer,X,X/B/C: outside the SFHA,false,2011-09-08,2011-09-08,1,1,4779.91,0,1,0
+NY,Tropical Storm Lee,36085,Richmond,A,A zones: 1% annual chance (SFHA),true,2011-09-06,2011-09-11,7,3,9420.28,0,1,5
+NY,Tropical Storm Lee,36085,Richmond,X,X/B/C: outside the SFHA,false,2011-09-11,2011-09-11,2,0,0.0,0,0,1
+NY,Tropical Storm Lee,36087,Rockland,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-07,1,1,1001.48,0,0,0
+NY,Tropical Storm Lee,36087,Rockland,X,X/B/C: outside the SFHA,false,2011-09-06,2011-09-06,1,0,0.0,0,0,1
+NY,Tropical Storm Lee,36091,Saratoga,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-12,19,14,189928.69,1,11,7
+NY,Tropical Storm Lee,36091,Saratoga,X,X/B/C: outside the SFHA,false,2011-09-09,2011-09-09,1,1,18678.06,0,0,1
+NY,Tropical Storm Lee,36093,Schenectady,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-08,5,2,3916.12,0,2,2
+NY,Tropical Storm Lee,36093,Schenectady,X,X/B/C: outside the SFHA,false,2011-09-08,2011-09-08,1,1,1114.14,0,0,1
+NY,Tropical Storm Lee,36095,Schoharie,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-08,14,8,48528.2,0,13,0
+NY,Tropical Storm Lee,36095,Schoharie,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-07,1,1,390.8,0,0,1
+NY,Tropical Storm Lee,36103,Suffolk,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-20,9,6,62569.25,4,2,1
+NY,Tropical Storm Lee,36103,Suffolk,V,V zones: coastal high hazard (SFHA),true,2011-09-05,2011-09-11,3,2,21884.22,1,0,2
+NY,Tropical Storm Lee,36103,Suffolk,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-09,7,2,25880.31,1,0,6
+NY,Tropical Storm Lee,36105,Sullivan,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-19,8,5,44276.93,0,4,3
+NY,Tropical Storm Lee,36105,Sullivan,X,X/B/C: outside the SFHA,false,2011-09-06,2011-09-15,5,5,61832.39,0,4,1
+NY,Tropical Storm Lee,36107,Tioga,A,A zones: 1% annual chance (SFHA),true,2011-09-05,2011-09-16,571,548,37679992.36,17,389,154
+NY,Tropical Storm Lee,36107,Tioga,X,X/B/C: outside the SFHA,false,2011-09-06,2011-09-12,110,104,8557910.34,5,66,35
+NY,Tropical Storm Lee,36109,Tompkins,A,A zones: 1% annual chance (SFHA),true,2011-09-07,2011-09-08,5,5,31143.87,0,3,2
+NY,Tropical Storm Lee,36109,Tompkins,X,X/B/C: outside the SFHA,false,2011-09-07,2011-09-08,3,3,27914.31,0,1,2
+NY,Tropical Storm Lee,36111,Ulster,A,A zones: 1% annual chance (SFHA),true,2011-09-06,2011-09-21,23,14,280847.48,0,12,11
+NY,Tropical Storm Lee,36111,Ulster,X,X/B/C: outside the SFHA,false,2011-09-05,2011-09-08,9,6,34168.24,0,3,6
+NY,Tropical Storm Lee,36113,Warren,X,X/B/C: outside the SFHA,false,2011-09-12,2011-09-12,1,0,0.0,0,1,0
+NY,Tropical Storm Lee,36115,Washington,A,A zones: 1% annual chance (SFHA),true,2011-09-08,2011-09-08,1,0,0.0,0,1,0
+NY,Tropical Storm Lee,36119,Westchester,A,A zones: 1% annual chance (SFHA),true,2011-09-06,2011-09-08,39,26,182928.6,3,16,19
+NY,Tropical Storm Lee,36119,Westchester,X,X/B/C: outside the SFHA,false,2011-09-05,2011-09-17,37,26,296710.69,3,6,26
+NY,Tropical Storm Lee,UNKNOWN,Unknown county,A,A zones: 1% annual chance (SFHA),true,2011-09-08,2011-09-08,2,2,130961.42,0,0,2
+NY,Tropical Storm Lee,UNKNOWN,Unknown county,X,X/B/C: outside the SFHA,false,2011-09-10,2011-09-10,1,1,9263.64,0,1,0

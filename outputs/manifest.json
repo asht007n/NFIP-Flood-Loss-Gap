@@ -1,0 +1,96 @@
+{
+  "pulled_at_utc": "2026-10-20T18:51:35+00:00",
+  "states": [
+    "NY"
+  ],
+  "pulled_via": "OpenFEMA API, using the same queries as pipeline/download.py",
+  "files": [
+    {
+      "file": "nfip_claims_v3_NY.csv.gz",
+      "entity": "NfipClaims",
+      "version": "v3",
+      "filter": "state eq 'NY'",
+      "columns": [
+        "id",
+        "state",
+        "countyCode",
+        "censusGeoid",
+        "dateOfLoss",
+        "yearOfLoss",
+        "ratedFloodZone",
+        "floodZoneCurrent",
+        "occupancyType",
+        "primaryResidenceIndicator",
+        "policyCount",
+        "amountPaidOnBuildingClaim",
+        "amountPaidOnContentsClaim",
+        "amountPaidOnIncreasedCostOfComplianceClaim",
+        "buildingDamageAmount",
+        "contentsDamageAmount",
+        "totalBuildingInsuranceCoverage",
+        "totalContentsInsuranceCoverage",
+        "causeOfDamage",
+        "floodEvent",
+        "eventDesignationNumber"
+      ],
+      "expected_rows": 175430,
+      "rows": 175430,
+      "first_id": 5448689,
+      "last_id": 8174656,
+      "pages": 18,
+      "sha256": "17241a098ff27f8585b8af348616995cfc9f39f56d3f60a477e63203b1bf749f",
+      "bytes": 4575696,
+      "catalog": {
+        "name": "NfipClaims",
+        "version": 3,
+        "recordCount": 2725989,
+        "lastDataSetRefresh": "2026-09-09T16:23:10.614Z"
+      }
+    },
+    {
+      "file": "nfip_policies_v3_NY.csv.gz",
+      "entity": "NfipPolicies",
+      "version": "v3",
+      "filter": "propertyState eq 'NY'",
+      "columns": [
+        "id",
+        "propertyState",
+        "censusGeoid",
+        "ratedFloodZone",
+        "floodZoneCurrent",
+        "occupancyType",
+        "primaryResidenceIndicator",
+        "policyEffectiveDate",
+        "policyTerminationDate",
+        "cancellationDateOfFloodPolicy",
+        "policyTermIndicator",
+        "policyCount",
+        "totalInsurancePremiumOfThePolicy",
+        "policyCost",
+        "fullRiskPremium",
+        "totalBuildingInsuranceCoverage",
+        "totalContentsInsuranceCoverage"
+      ],
+      "expected_rows": 2705125,
+      "rows": 2705125,
+      "first_id": 148513197,
+      "last_id": 223252555,
+      "pages": 271,
+      "sha256": "5d0306fae7caae25182f56f12b4ed022be7fd71a871e92a9ba531a81227b30c4",
+      "bytes": 55736815,
+      "catalog": {
+        "name": "NfipPolicies",
+        "version": 3,
+        "recordCount": 74739461,
+        "lastDataSetRefresh": "2026-09-09T18:03:47.071Z"
+      }
+    },
+    {
+      "file": "nfip_penetration_rates_v1.csv.gz",
+      "url": "https://www.fema.gov/api/open/v1/NfipResidentialPenetrationRates.csv",
+      "rows": 3159,
+      "sha256": "1c30d8b299e54a42c44264a5e360865fa695d8787ae36946d8328516ec46f56f",
+      "bytes": 140301
+    }
+  ]
+}
